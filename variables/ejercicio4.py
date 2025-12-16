@@ -1,0 +1,13 @@
+numero_entero = int(22)
+numero_decimal = float(22.4)
+cadena_txt = str("Hola")
+booleano = bool(True)
+
+print(numero_entero)
+print(type(numero_entero))
+print(numero_decimal)
+print(type(numero_decimal))
+print(cadena_txt)
+print(type(cadena_txt))
+print(booleano)
+print(type(booleano))

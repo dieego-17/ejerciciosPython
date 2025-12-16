@@ -1,0 +1,1 @@
+el contenido que se encuentra en este archivo origen.txt se va a copiar al archivo de destino.txt
